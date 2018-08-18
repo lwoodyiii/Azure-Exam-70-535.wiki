@@ -1,0 +1,1 @@
+A resource manager is a container for resources.
