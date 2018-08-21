@@ -1,1 +1,1 @@
-Logic Apps is a glue that uses connectors and actions to orchestrate workflows. Compare to BizTalk Server.
+Logic Apps is a glue that uses [connectors](https://docs.microsoft.com/en-us/connectors/) and actions to orchestrate workflows. Compare to BizTalk Server.
